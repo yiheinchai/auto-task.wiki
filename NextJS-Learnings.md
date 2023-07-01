@@ -1,0 +1,3 @@
+# Route Handlers
+## Post
+Reading request data from post request: https://github.com/vercel/next.js/discussions/46483
